@@ -45,11 +45,34 @@
         text-align: center;
         font-size: 20px;
       }
+      .tipos {
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+        margin: 10px 0;
+      }
+
       .tipo {
-        display: block;
-        margin: 10px auto;
-        width: 100px;
-        height: auto;
+        padding: 5px 12px;
+        border-radius: 20px;
+        color: white;
+        font-size: 30px;
+        font-weight: bold;
+      }
+      .planta {
+        background-color: #78c850;
+      }
+
+      .veneno {
+        background-color: #a040a0;
+      }
+
+      .fogo {
+        background-color: #f08030;
+      }
+
+      .agua {
+        background-color: #6890f0;
       }
       #bulbasauro {
         background-color: #11ffa8;
@@ -102,9 +125,9 @@
     <div id="bulbasauro">
       <div id="imgbulbassauro"></div>
       <h2>Bulbasauro</h2>
-      <div>
-        <img src="imagens/planta.jpg" alt="tipo planta" class="tipo" />
-        <img src="imagens/veneno.webp" alt="tipo veneno" class="tipo" />
+      <div class="tipos">
+        <span class="tipo planta">Planta</span>
+        <span class="tipo veneno">Veneno</span>
       </div>
       <p>
         Uma estranha planta foi semeada em suas costas na hora de seu
@@ -115,7 +138,9 @@
     <div id="charmander">
       <div id="imgcharmander"></div>
       <h3>Charmander</h3>
-      <img src="imagens/fogo.jpg" alt="tipo fogo" class="tipo" />
+      <div class="tipos">
+        <span class="tipo fogo">Fogo</span>
+      </div>
       <p>
         Prefere, obviamente, lugares quentes. Dizem que quando pega chuva, vapor
         sai da ponte de sua cauda.
@@ -125,7 +150,9 @@
     <div id="squirtle">
       <div id="imgsquirtle"></div>
       <h3>Squirtle</h3>
-      <img src="imagens/agua.png" alt="tipo água" class="tipo" />
+      <div class="tipos">
+        <span class="tipo agua">Água</span>
+      </div>
       <p>
         Após o nascimento, suas costas incham e endurecem, formando uma
         carapaça. Jatos poderosos de espuma saem de sua boca.
