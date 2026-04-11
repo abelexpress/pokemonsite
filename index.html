@@ -39,12 +39,6 @@
         border-radius: 5px;
         font-size: 20px;
       }
-      p {
-        color: #0e0c0c;
-        font-family: "Arial", sans-serif;
-        text-align: center;
-        font-size: 20px;
-      }
       .tipos {
         display: flex;
         justify-content: center;
@@ -79,18 +73,21 @@
         border-radius: 10px;
         padding: 20px;
         margin: 20px;
+        width: 300px;
       }
       #charmander {
         background-color: #f72f40;
         border-radius: 10px;
         padding: 20px;
         margin: 20px;
+        width: 300px;
       }
       #squirtle {
         background-color: #00abfa;
         border-radius: 10px;
         padding: 20px;
         margin: 20px;
+        width: 300px;
       }
       #imgbulbassauro {
         background-image: url("imagens/bulbassauro.jpeg");
@@ -119,45 +116,61 @@
     </style>
   </head>
   <body>
-    <h1>Bem-vindo ao Pokelaboratório</h1>
-    <p>Aqui você poderá escolher seu inicial e começar sua aventura!</p>
-
-    <div id="bulbasauro">
-      <div id="imgbulbassauro"></div>
-      <h2>Bulbasauro</h2>
-      <div class="tipos">
-        <span class="tipo planta">Planta</span>
-        <span class="tipo veneno">Veneno</span>
-      </div>
+    <header>
+      <h1>Bem-vindo ao Pokelaboratório</h1>
+      <p>Aqui você poderá escolher seu inicial e começar sua aventura!</p>
       <p>
-        Uma estranha planta foi semeada em suas costas na hora de seu
-        nascimento. A planta cresce com o pokémon.
+        Bem-vindo ao mundo pokemon! Repleto das mais notórias e misteriosas
+        coisas vivas que atravessam os céus, o fundo dos oceanos, e as elevadas
+        montanhas. Permeando vilarejos e cidades, não há um lugar no mundo em
+        que eles não possam ser encontrados. E para o tanto de pokémons que há
+        nesse mundo, há o tanto de sonhos e aventuras a se explorar.
       </p>
-      <a href="#">eu escolho você!</a>
-    </div>
-    <div id="charmander">
-      <div id="imgcharmander"></div>
-      <h3>Charmander</h3>
-      <div class="tipos">
-        <span class="tipo fogo">Fogo</span>
-      </div>
-      <p>
-        Prefere, obviamente, lugares quentes. Dizem que quando pega chuva, vapor
-        sai da ponte de sua cauda.
-      </p>
-      <a href="#">eu escolho você!</a>
-    </div>
-    <div id="squirtle">
-      <div id="imgsquirtle"></div>
-      <h3>Squirtle</h3>
-      <div class="tipos">
-        <span class="tipo agua">Água</span>
-      </div>
-      <p>
-        Após o nascimento, suas costas incham e endurecem, formando uma
-        carapaça. Jatos poderosos de espuma saem de sua boca.
-      </p>
-      <a href="#">eu escolho você!</a>
-    </div>
+    </header>
+    <main>
+      <section id="inicial">
+        <h2>Escolha seu Pokémon Inicial</h2>
+        <div id="bulbasauro">
+          <div id="imgbulbassauro"></div>
+          <h2>Bulbasauro</h2>
+          <div class="tipos">
+            <span class="tipo planta">Planta</span>
+            <span class="tipo veneno">Veneno</span>
+          </div>
+          <p>
+            Uma estranha planta foi semeada em suas costas na hora de seu
+            nascimento. A planta cresce com o pokémon.
+          </p>
+          <a href="#">eu escolho você!</a>
+        </div>
+        <div id="charmander">
+          <div id="imgcharmander"></div>
+          <h3>Charmander</h3>
+          <div class="tipos">
+            <span class="tipo fogo">Fogo</span>
+          </div>
+          <p>
+            Prefere, obviamente, lugares quentes. Dizem que quando pega chuva,
+            vapor sai da ponte de sua cauda.
+          </p>
+          <a href="#">eu escolho você!</a>
+        </div>
+        <div id="squirtle">
+          <div id="imgsquirtle"></div>
+          <h3>Squirtle</h3>
+          <div class="tipos">
+            <span class="tipo agua">Água</span>
+          </div>
+          <p>
+            Após o nascimento, suas costas incham e endurecem, formando uma
+            carapaça. Jatos poderosos de espuma saem de sua boca.
+          </p>
+          <a href="#">eu escolho você!</a>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p>© 2024 Pokelaboratório. Todos os direitos reservados.</p>
+    </footer>
   </body>
 </html>
